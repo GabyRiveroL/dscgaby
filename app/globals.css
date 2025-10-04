@@ -1,0 +1,27 @@
+/* Base globals for COMPUSOL */
+
+/* === Branding variables fallback (in case layout hasn't loaded yet) === */
+:root{
+  --brand-primary: #2563eb;
+  --brand-secondary: #0ea5e9;
+  --brand-text: #0b1220;
+  --brand-bg: #ffffff;
+}
+
+.btn-primary{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.625rem 1rem;border-radius:1rem;border:1px solid transparent;
+  background: linear-gradient(90deg,var(--brand-primary),var(--brand-secondary));
+  color:#fff;font-weight:700;box-shadow:0 6px 20px rgba(37,99,235,.25);
+  transition:transform .1s ease, box-shadow .2s ease, opacity .2s ease;
+}
+.btn-primary:hover{ transform:translateY(-1px); box-shadow:0 8px 24px rgba(37,99,235,.3); opacity:.95; }
+.btn-primary:active{ transform:translateY(0); }
+
+.btn-secondary{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.625rem 1rem;border-radius:1rem;border:1px solid rgba(0,0,0,.08);
+  background:#fff;color:var(--brand-primary);font-weight:700;
+  box-shadow:0 3px 10px rgba(2,6,23,.06);
+}
+.btn-secondary:hover{ background:rgba(2,6,23,.02); }

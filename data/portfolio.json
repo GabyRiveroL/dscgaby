@@ -1,0 +1,42 @@
+{
+  "categories": [
+    "Impresión",
+    "Sublimación",
+    "Fotografía",
+    "Invitaciones",
+    "Desarrollo web",
+    "Apps"
+  ],
+  "items": [
+    {
+      "title": "Lona para evento",
+      "img": "/portfolio-1.jpg",
+      "category": "Impresión"
+    },
+    {
+      "title": "Invitación 3D",
+      "img": "/portfolio-2.jpg",
+      "category": "Invitaciones"
+    },
+    {
+      "title": "Sublimación en taza",
+      "img": "/portfolio-3.jpg",
+      "category": "Sublimación"
+    },
+    {
+      "title": "Sitio web institucional",
+      "img": "/portfolio-4.jpg",
+      "category": "Desarrollo web"
+    },
+    {
+      "title": "App de pedidos",
+      "img": "/portfolio-5.jpg",
+      "category": "Apps"
+    },
+    {
+      "title": "Panorámica de clausura",
+      "img": "/portfolio-6.jpg",
+      "category": "Fotografía"
+    }
+  ]
+}

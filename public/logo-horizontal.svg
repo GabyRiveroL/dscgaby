@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="340" height="80" viewBox="0 0 340 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F3D27B"/>
+      <stop offset="50%" stop-color="#C9A227"/>
+      <stop offset="100%" stop-color="#8C6A12"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0A3D91"/>
+      <stop offset="100%" stop-color="#06285F"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,8)">
+    <circle cx="32" cy="32" r="30" fill="url(#blue)"/>
+    <circle cx="32" cy="32" r="27" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M44 24c-2.8-4.4-7.4-7-12.5-7C22 17 16 24 16 32s6 15 15.5 15c5.1 0 9.7-2.6 12.5-7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M32 22h6l-6 10h6L26 48l4-12h-6l8-14z" fill="url(#gold)"/>
+  </g>
+  <g transform="translate(80,18)">
+    <text x="0" y="20" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="28" fill="#0A3D91">COMPUSOL</text>
+    <text x="0" y="42" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6B7280">Soluciones asertivas, justo cuando las necesitas</text>
+  </g>
+</svg>

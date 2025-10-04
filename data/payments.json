@@ -1,0 +1,75 @@
+{
+  "methods": {
+    "stripe": {
+      "enabled": true,
+      "label": "Tarjeta / SPEI / OXXO (Stripe)"
+    },
+    "mercadopago": {
+      "enabled": true,
+      "label": "Mercado Pago"
+    },
+    "paypal": {
+      "enabled": true,
+      "label": "PayPal"
+    }
+  },
+  "links": {
+    "diagnostico": {
+      "stripe": "https://example.com/stripe/diagnostico",
+      "mercadopago": "https://example.com/mercadopago/diagnostico",
+      "paypal": "https://paypal.me/compusol/300"
+    },
+    "mantenimiento-reparacion": {
+      "anticipo": {
+        "stripe": "https://example.com/stripe/mantenimiento-anticipo",
+        "mercadopago": "",
+        "paypal": ""
+      },
+      "total": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      }
+    },
+    "impresion-gran-formato": {
+      "anticipo": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      },
+      "total": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      }
+    },
+    "sublimacion-personalizados": {
+      "anticipo": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      },
+      "total": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      }
+    },
+    "desarrollo-web": {
+      "anticipo": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      },
+      "total": {
+        "stripe": "",
+        "mercadopago": "",
+        "paypal": ""
+      }
+    }
+  },
+  "notes": {
+    "oxxo": "Los pagos en efectivo pueden tardar en acreditarse. Considera plazos antes de iniciar trabajos urgentes.",
+    "spei": "Transferencias SPEI suelen acreditarse en minutos (depende del banco)."
+  }
+}

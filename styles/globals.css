@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-primary { @apply inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-white shadow-lg hover:shadow-xl transition active:scale-95; background:#0A3D91; }
+.btn-secondary { @apply inline-flex items-center gap-2 rounded-2xl px-5 py-3 border shadow hover:shadow-md transition; border-color:#C9A227; color:#0A3D91; background:#fff; }
+.section { @apply py-16 md:py-24; }
+.grad-card::before { content:''; position:absolute; inset:-40px -40px auto auto; width:200px; height:200px; border-radius:9999px; background:rgba(10,61,145,.06); }
